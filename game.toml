@@ -1,0 +1,63 @@
+# Autofilled by tools/new_project_layout/probe_disc.py from your legal dump.
+# Review before shipping. Runtime quirks / overlay seeds still need hand work.
+
+[game]
+name = "Thrasher"
+id = "SLUS-00935"
+players = 2
+exe = "disc/SLUS_009.35"
+disc = "path/to/Thrasher (USA).cue"
+load_address = "0x80010000"
+entry_pc = "0x8005D1B0"
+text_size = "0x0007B000"
+stack_base = "0x801FFF00"
+
+# Digests are for data Track 01 (first BINARY FILE / TRACK 01).
+[prepare_disc]
+out_dir = "disc"
+bin_name = "Thrasher - Skate and Destroy (USA).bin"
+cue_name = "Thrasher - Skate and Destroy (USA).cue"
+boot_exe = "SLUS_009.35"
+known_sizes = [367325952]
+known_md5 = [
+  "8caf2af3e519ec7682515694a0bc30a0",
+]
+known_sha1 = [
+  "f0503f80be5362b6a55e0533bc2645b1023452f9",
+]
+known_crc32 = [
+  "37c13e0a",
+]
+
+[recompiler]
+seeds = "seeds/ghidra_funcs.txt"
+out_dir = "generated"
+strict = true
+
+[runtime]
+window_title = "Thrasher Recompiled"
+memcard_dir = "saves"
+overlay_cache = false
+
+[video]
+renderer = "opengl"
+aspect_ratio = "4:3"
+
+[controller]
+default_mode = "digital"
+
+# Online mount gate: digests + track count + optional TOC fingerprint
+# (see docs/NETPLAY.md).
+[netplay]
+require_cue = true
+required_tracks = 1
+required_disc_fp = "247a8666ab7181bc3f4cddc071f0c2fa9aa3e1dad6ecda7d3341287fda94ab2c"
+
+# Widescreen (used only while the "Widescreen (16:9)" mod is enabled).
+# native_wide = false selects the projection-squash method, which works on
+# games that never draw geometry past the 4:3 screen edge.
+[widescreen]
+native_wide = false
+# Detect 3D gameplay frames by counting GTE projected vertices (no per-sprite tag for this game).
+gte_game_mode = true
+hud_sprt_squash = true

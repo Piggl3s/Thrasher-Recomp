@@ -1,0 +1,22 @@
+format_version = 5
+id = "thrasher.enhancement.widescreen"
+version = "1.0.0"
+name = "Thrasher Widescreen"
+author = "Thrasher-Recomp"
+description = "Experimental 16:9 widescreen. Uses the generic projection squash only; HUD, sprites and edge culling are not tuned for this game yet. Disabled by default."
+resolver = "declarative"
+save_compatibility = "shared"
+
+[[target]]
+game_id = "*"
+
+[[feature]]
+id = "widescreen"
+name = "Widescreen (16:9)"
+description = "Wider field of view at 16:9. Experimental: expect HUD and edge-of-screen glitches."
+group = "Visual"
+default_enabled = false
+
+[[plugin]]
+feature = "widescreen"
+id = "thrasher.widescreen"
