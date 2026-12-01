@@ -72,14 +72,6 @@ need a retail BIOS.
 Keyboard defaults (from `keybinds.ini`; editable in the launcher's Controls
 page). Gamepads are set up in the launcher.
 
-| PS1 | Key | PS1 | Key |
-|---|---|---|---|
-| D-pad | Arrow keys | L1 / R1 | Q / W |
-| Cross | X | L2 / R2 | E / R |
-| Circle | S | Start | Return |
-| Square | Z | Select | Right Shift |
-| Triangle | A | | |
-
 **Player 2 uses the same default keys as Player 1**, so set Player 2 to a second
 pad or to **None** in the launcher.
 
@@ -100,7 +92,7 @@ Not tested yet:
 - Widescreen in every level and on every screen. Expect edge-of-screen glitches
   in places.
 
-Expect bugs. If you hit one, see [How can I help?](#how-can-i-help).
+Expect bugs. Thrasher always had a few but If you hit one you think is recomp related, see [How can I help?](#how-can-i-help).
 
 ### Widescreen
 
