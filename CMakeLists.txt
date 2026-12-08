@@ -44,6 +44,8 @@ psxrecomp_add_game_runtime(psx-runtime
     ENABLE_SETUP_WIZARD
     # Title-owned plugins (widescreen mod activation).
     EXTRAS_SOURCES "${CMAKE_CURRENT_SOURCE_DIR}/thrasher_plugins.c"
+    # Public release packages must not ship these two builtin mods.
+    EXCLUDE_BUILTIN_MODS psx.enhancement.cd-speed psx.enhancement.fast-loading
     WINDOW_TITLE "Thrasher"
     DEFAULT_GAME_CONFIG_PATH "game.toml"
     MAX_PLAYERS 2
