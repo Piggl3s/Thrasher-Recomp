@@ -1,5 +1,7 @@
 # Thrasher: Skate and Destroy — PS1 static recompilation
 
+<a href="https://recomplauncher.com"><picture><source media="(prefers-color-scheme: dark)" srcset="https://recomplauncher.com/assets/press/launcher/badge-light.svg"><img alt="Get it on RecompLauncher" src="https://recomplauncher.com/assets/press/launcher/badge-dark.svg" height="48"></picture></a>
+
 **Someone needed to recompile Rockstar's greatest game!**
 
 With all the noise about GTA 6, this seemed like the right time to give some
